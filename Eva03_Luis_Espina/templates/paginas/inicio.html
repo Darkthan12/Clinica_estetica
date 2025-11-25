@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block titulo %}Inicio{% endblock %}
+
+{% block contenido %}
+<div class="p-5 bg-light">
+    <div class="container">
+        <h2 class="display-3">Bienvenido al sitio de Productos</h2>
+        <p class="lead">Empezar a ingresar productos para exhibición</p>
+        <hr class="my-2">
+        <p class="lead">
+            <a class="btn btn-primary btn-lg" href="{% url 'productos' %}" role="button">Empezar</a>
+        </p>
+    </div>
+</div>
+{% endblock %}
